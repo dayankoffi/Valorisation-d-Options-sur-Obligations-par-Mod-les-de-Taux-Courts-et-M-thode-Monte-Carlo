@@ -1,0 +1,2 @@
+# Valorisation-d-Options-sur-Obligations-par-Mod-les-de-Taux-Courts-et-M-thode-Monte-Carlo
+ valorisation d’options sur obligations en comparant les modèles de taux courts de Vasicek et CIR.  Solutions analytiques (Jamshidian) et des simulations de Monte-Carlo avec discrétisation d'Euler pour valider la convergence. L'analyse porte sur la dynamique de retour à la moyenne, la parité Call-Put et la gestion de la positivité des taux.
