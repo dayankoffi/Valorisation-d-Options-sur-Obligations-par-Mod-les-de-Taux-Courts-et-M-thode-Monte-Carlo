@@ -3,7 +3,7 @@ a=0,1, b=0,04, σ=0,01 dans l’univers risque neutre.
 
 Quel est le prix d’une obligation ZC de maturité 5 ans, de nominal (valeur de remboursement) 1 euro avec un taux court initial de 1% ?    
 
-Quel est le taux de rendement actuariel associé à ce prix ? Commentez"""
+Quel est le taux de rendement actuariel associé à ce prix ? """
 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -35,9 +35,9 @@ print(f"Taux actuariel : {yield_v:.2%}")
 #(b = 4%), le modèle anticipe une hausse graduelle des taux sur 5 ans. Cette remontée attendue des taux exerce une pression à la baisse sur le prix de l'obligation, 
 # ce qui porte mécaniquement son rendement actuariel (1,61%) à un niveau supérieur au taux court de départ.
 
-"""Reprendre les données de l’exercice 1 et calculer le prix du ZC à 5 ans et son taux de rendement actuariel en appliquant les formules du modèle de Cox-Ingersol et Ross (CIR).  
+"""Reprennons les mêmes données et calculons le prix du ZC à 5 ans et son taux de rendement actuariel en appliquant les formules du modèle de Cox-Ingersol et Ross (CIR).  
 
-Comparez les résultats avec ceux de l’exercice 1."""
+Comparons les résultats avec ceux de l’exercice 1."""
 
 # Paramètres identiques à l'Ex 1
 
@@ -61,7 +61,7 @@ a=1, b=0,06, σ=0,02
 
 Le taux initial est à 2%.   
 
-Calculer le prix d’un Call européen à 1 an, de prix d’exercice 90 euros, sur une obligation zéro-coupon de nominal 100 euros (valeur de remboursement) et d’échéance 3 ans. 
+Calculons le prix d’un Call européen à 1 an, de prix d’exercice 90 euros, sur une obligation zéro-coupon de nominal 100 euros (valeur de remboursement) et d’échéance 3 ans. 
 
 En déduire le prix du Put de mêmes caractéristiques que le Call. """
 
@@ -97,11 +97,11 @@ print(f"Prix du Put : {put_price:.4f} €")
 #  avec un taux initial (2%) très inférieur à la moyenne de long terme (6%), le modèle de Vasicek anticipe une hausse des taux, ce qui augmente la probabilité 
 # que le prix de l'obligation baisse en dessous du strike de 90 €. Ces deux prix respectent rigoureusement la relation de parité Call-Put adaptée aux obligations.
 
-"""1.Reprendre les données de l’exercice 3 et proposer une méthode alternative de pricing du Call sur le zero-coupon en utilisant des simulations de Monte Carlo. 
+"""1.Reprendre les données de l’exercice 3 et proposons une méthode alternative de pricing du Call sur le zero-coupon en utilisant des simulations de Monte Carlo. 
 
-Il vous faut maintenant calculer le prix du Call comme l’espérance de la valeur actualisée de son Payoff. L’exercice sera simplifié en retenant un taux d’actualisation constant identique au taux de rendement actuariel du zéro-coupon. 
+Il nous faut maintenant calculer le prix du Call comme l’espérance de la valeur actualisée de son Payoff. L’exercice sera simplifié en retenant un taux d’actualisation constant identique au taux de rendement actuariel du zéro-coupon. 
 
- Vous comparez les résultats obtenus avec ceux de l’exercice 3 et discuterez la pertinence de la méthode de l’exercice 4.
+ nous comparerons les résultats obtenus avec ceux de l’exercice 3 et discuterons la pertinence de la méthode de l’exercice 4.
 
 """
 
@@ -148,4 +148,5 @@ plt.show()
 #le prix du Call obtenu par simulation de Monte Carlo est de 0,3244 €. Ce résultat est très proche du prix théorique de 0,3273 € 
 # calculé à l'exercice 3, ce qui valide la convergence de la méthode numérique vers la solution analytique de Vasicek.
 #La pertinence de cette méthode de Monte Carlo réside dans sa flexibilité, car elle permet de modéliser des produits dérivés 
+
 # complexes dont le payoff dépend de toute la trajectoire des taux.
